@@ -308,6 +308,12 @@ defaults:
       type: "posts"
     values:
       published: false
+  # news hidden for now; remove this block (and `published: false` in _pages/news.md) to re-enable
+  - scope:
+      path: ""
+      type: "news"
+    values:
+      published: false
 
 sass:
   style: compressed
