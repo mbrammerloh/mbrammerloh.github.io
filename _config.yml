@@ -321,12 +321,6 @@ defaults:
       type: "teachings"
     values:
       published: false
-  # projects hidden for now; remove this block (and `published: false` in _pages/projects.md) to re-enable
-  - scope:
-      path: ""
-      type: "projects"
-    values:
-      published: false
 
 sass:
   style: compressed

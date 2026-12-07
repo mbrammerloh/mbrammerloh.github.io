@@ -2,11 +2,9 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
-nav: false
-published: false # projects hidden for now; remove this line to re-enable
+description:
+nav: true
 nav_order: 3
-display_categories: [work, fun]
 horizontal: false
 ---
 
