@@ -2,12 +2,26 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.
+description: Open data and code accompanying my publications.
 nav: true
 nav_order: 4
 ---
 
-{% if site.data.repositories.github_users %}
+{% if site.data.repositories.data_repos.size > 0 %}
+
+## Data and code
+
+{% for repo in site.data.repositories.data_repos %}
+
+<div class="mb-4">
+  <h3 class="mb-1"><a href="{{ repo.url }}" target="_blank" rel="noopener">{{ repo.title }}</a> <small class="text-muted">· {{ repo.host }}</small></h3>
+  <p class="mb-1">{{ repo.description }}</p>
+  {% if repo.paper %}<p class="mb-0"><small>Accompanies: <a href="{{ '/publications/' | relative_url }}#{{ repo.paper }}">{{ repo.paper_label }}</a></small></p>{% endif %}
+</div>
+{% endfor %}
+{% endif %}
+
+{% if site.data.repositories.github_users.size > 0 %}
 
 ## GitHub users
 
@@ -35,7 +49,7 @@ nav_order: 4
 {% endif %}
 {% endif %}
 
-{% if site.data.repositories.github_repos %}
+{% if site.data.repositories.github_repos.size > 0 %}
 
 ## GitHub Repositories
 

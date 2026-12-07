@@ -2,7 +2,8 @@
 layout: default
 permalink: /blog/
 title: blog
-nav: true
+nav: false
+published: false # blog hidden until there are posts; remove this line to re-enable
 nav_order: 1
 pagination:
   enabled: true

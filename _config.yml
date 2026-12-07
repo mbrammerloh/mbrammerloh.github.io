@@ -7,20 +7,21 @@ first_name: Malte
 middle_name:
 last_name: Brammerloh
 contact_note: >
-  #You can even add a little note about which of these is the best way to reach you.
+  The best way to reach me is by email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Malte Brammerloh, physicist and MRI researcher at Lausanne University Hospital (CHUV).
+  Biophysical modeling, diffusion MRI and MRS, iron and the substantia nigra.
 footer_text: >
+  Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license">CC BY-NC 4.0</a>.
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: Malte Brammerloh, MRI, diffusion MRI, diffusion-weighted MRS, biophysical modeling, substantia nigra, iron, Parkinson's disease, CHUV # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
-apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
+icon: octopus_favicon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+apple_touch_icon: octopus_favicon.png # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: https://mbrammerloh.github.io # the base hostname & protocol for your site
-baseurl:  # the subpath of your site, e.g. /blog/. Leave blank for root
+baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
@@ -173,17 +174,12 @@ disqus_shortname: al-folio # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-    categories: [external-posts]
-    tags: [medium]
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
-    categories: [external-posts]
-    tags: [google]
+external_sources: []
+# Example:
+#   - name: medium.com
+#     rss_url: https://medium.com/@your-handle/feed
+#     categories: [external-posts]
+#     tags: [medium]
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -244,7 +240,6 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -264,7 +259,7 @@ plugins:
   - jekyll-archives-v2
   - jekyll-cache-bust
   - jekyll-email-protect
-  - jekyll-feed
+  # - jekyll-feed # RSS feed off for now; uncomment to re-enable /feed.xml
   - jekyll-get-json
   - jekyll-imagemagick
   - jekyll-jupyter-notebook
@@ -308,6 +303,30 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  # blog hidden until there are real posts; remove this block (and `published: false` in _pages/blog.md) to re-enable
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      published: false
+  # news hidden for now; remove this block (and `published: false` in _pages/news.md) to re-enable
+  - scope:
+      path: ""
+      type: "news"
+    values:
+      published: false
+  # teaching hidden for now; remove this block (and `published: false` in _pages/teaching.md) to re-enable
+  - scope:
+      path: ""
+      type: "teachings"
+    values:
+      published: false
+  # projects hidden for now; remove this block (and `published: false` in _pages/projects.md) to re-enable
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      published: false
 
 sass:
   style: compressed
@@ -356,8 +375,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Brammerloh]
+  first_name: [Malte, M., M. D., MD]
 
   style: apa
   locale: en

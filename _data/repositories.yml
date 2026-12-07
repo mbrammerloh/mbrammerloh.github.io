@@ -1,14 +1,18 @@
-github_users:
-  - torvalds
-  - alshedivat
+# GitHub profiles and repositories shown on the repositories page (leave empty to hide the section)
+github_users: []
 
 repo_description_lines_max: 2
 
-github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+github_repos: []
+
+# Data and code repositories hosted elsewhere (OSF, Zenodo, ...)
+data_repos:
+  - title: A neuroimaging atlas of the nigrosomes in the substantia nigra based on 3D histology
+    url: https://osf.io/gsphy/
+    host: OSF
+    description: >
+      3D probability maps of nigrosomes 1–5 and the substantia nigra in MNI 2009b (AHEAD template) space,
+      with the scripts, transformations and a Singularity container to generate the atlas and apply it to
+      ultra-high-resolution MRI.
+    paper: brammerloh2026nigrosome
+    paper_label: Brammerloh et al., Scientific Data (2026)
