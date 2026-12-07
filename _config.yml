@@ -14,7 +14,6 @@ footer_text: >
   Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license">CC BY-NC 4.0</a>.
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
 keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: octopus_favicon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -319,6 +318,12 @@ defaults:
   - scope:
       path: ""
       type: "teachings"
+    values:
+      published: false
+  # projects hidden for now; remove this block (and `published: false` in _pages/projects.md) to re-enable
+  - scope:
+      path: ""
+      type: "projects"
     values:
       published: false
 
