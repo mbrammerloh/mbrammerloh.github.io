@@ -5,6 +5,8 @@ description: Toward an MRI biomarker of dopaminergic neurons for an earlier diag
 img: assets/img/projects/sn_mri_neuron_microscopy.jpg
 importance: 1
 related_publications: true
+_styles: >
+  .post-description { font-size: 1.35rem; font-weight: 300; }
 ---
 
 In Parkinson's disease, iron-rich dopaminergic neurons in a small midbrain region, the substantia nigra, die off — most strongly in its subregion nigrosome 1.
@@ -57,6 +59,8 @@ The disappearance of the swallow tail sign therefore does not mean the loss of n
 
 We made our 3D histological atlas of the five nigrosomes, co-aligned to the MNI152 2009b space, openly available to enable nigrosome-specific MRI studies {% cite brammerloh2026nigrosome %}.
 The atlas, the scripts to generate it, and usage examples are in the [nigrosome atlas repository on OSF](https://osf.io/gsphy/).
+The atlas was used to demonstrate the [differential involvement of the nigrosomes in Parkinson's disease](https://www.biorxiv.org/content/10.64898/2026.09.24.754224v1) in vivo for the first time {% cite li2026selective %}.
+It also helped to examine [nigrosome-like structures in chimpanzees](https://www.biorxiv.org/content/10.64898/2026.05.08.721830v1) {% cite buttner2026single %}.
 
 ## Toward an earlier diagnosis
 
