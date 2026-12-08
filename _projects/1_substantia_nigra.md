@@ -60,4 +60,4 @@ The atlas, the scripts to generate it, and usage examples are in the [nigrosome 
 
 ## Toward an earlier diagnosis
 
-The international IronSleep study is testing whether iron-rich dopaminergic neurons can be measured in the living human brain and whether this enables an earlier diagnosis of Parkinson's disease.
+The international [IronSleep](https://www.cbs.mpg.de/neurophysics/third-party-funding/ironsleep) project, which combined sleep diagnostics with MRI and ended in 2025, tested whether iron-rich dopaminergic neurons can be measured in the living human brain and whether this enables an earlier diagnosis of Parkinson's disease.
