@@ -65,3 +65,6 @@ It also helped to examine [nigrosome-like structures in chimpanzees](https://www
 ## Toward an earlier diagnosis
 
 Based on these results, the international [IronSleep](https://www.cbs.mpg.de/neurophysics/third-party-funding/ironsleep) project, which combined sleep diagnostics with MRI and ended in 2025, tested whether iron-rich dopaminergic neurons can be measured in the living human brain and whether this enables an earlier diagnosis of Parkinson's disease.
+
+Together, our results explain how iron-rich dopaminergic neurons shape the MRI signal in the substantia nigra, improve the clinical interpretation of MR images in this region, and represent an important step toward an earlier MRI-based diagnosis of Parkinson's disease.
+Such an early diagnosis could allow novel treatments, which are currently being tested, to slow down the loss of dopaminergic neurons at an early stage.
